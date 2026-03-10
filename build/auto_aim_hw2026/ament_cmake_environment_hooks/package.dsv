@@ -1,0 +1,4 @@
+source;share/auto_aim_hw2026/local_setup.bash
+source;share/auto_aim_hw2026/local_setup.dsv
+source;share/auto_aim_hw2026/local_setup.sh
+source;share/auto_aim_hw2026/local_setup.zsh

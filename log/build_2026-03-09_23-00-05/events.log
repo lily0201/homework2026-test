@@ -1,0 +1,155 @@
+[0.000000] (-) TimerEvent: {}
+[0.000438] (auto_aim_hw2026) JobQueued: {'identifier': 'auto_aim_hw2026', 'dependencies': OrderedDict()}
+[0.000472] (auto_aim_hw2026) JobStarted: {'identifier': 'auto_aim_hw2026'}
+[0.004647] (auto_aim_hw2026) JobProgress: {'identifier': 'auto_aim_hw2026', 'progress': 'cmake'}
+[0.005096] (auto_aim_hw2026) Command: {'cmd': ['/usr/bin/cmake', '/home/zyl/Desktop/homework2026 test/homework2026/student_ws/src/auto_aim_hw2026', '-DCMAKE_INSTALL_PREFIX=/home/zyl/Desktop/homework2026 test/homework2026/student_ws/install/auto_aim_hw2026'], 'cwd': '/home/zyl/Desktop/homework2026 test/homework2026/student_ws/build/auto_aim_hw2026', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_US:en'), ('USER', 'zyl'), ('LC_TIME', 'zh_CN.UTF-8'), ('XDG_SESSION_TYPE', 'x11'), ('GIT_ASKPASS', '/usr/share/cursor/resources/app/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/zyl'), ('CHROME_DESKTOP', 'cursor.desktop'), ('CONDA_SHLVL', '0'), ('OLDPWD', '/home/zyl/Desktop/homework2026 test/homework2026/student_ws'), ('TERM_PROGRAM_VERSION', '2.6.13'), ('DESKTOP_SESSION', 'ubuntu'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/cursor.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('VSCODE_GIT_ASKPASS_MAIN', '/usr/share/cursor/resources/app/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_NODE', '/usr/share/cursor/cursor'), ('MANAGERPID', '2254'), ('SYSTEMD_EXEC_PID', '2706'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('_CE_M', ''), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '5905'), ('IM_CONFIG_PHASE', '1'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'fcitx'), ('LOGNAME', 'zyl'), ('JOURNAL_STREAM', '8:17986'), ('_', '/home/zyl/.local/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'zyl'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('_CE_CONDA', ''), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/home/zyl/.local/bin:/home/zyl/.local/bin:/home/zyl/.local/bin:/home/zyl/anaconda3/condabin:/opt/ros/humble/bin:/home/zyl/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/zyl:@/tmp/.ICE-unix/2678,unix/zyl:/tmp/.ICE-unix/2678'), ('INVOCATION_ID', 'b52a037ae5954e5abfc8d0711455753b'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':1'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('XMODIFIERS', '@im=fcitx'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-cd96d05c02.sock'), ('TERM_PROGRAM', 'vscode'), ('CURSOR_TRACE_ID', '435e6ec68ca24c78a94e7cd9c520a889'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/zyl/anaconda3/bin/python'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('VSCODE_GIT_IPC_AUTH_TOKEN', 'a0219ff50d4615ac22a7be66f4ee3f67c22e8540665cdcc37bf220ac8e18aeb5'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'fcitx'), ('PWD', '/home/zyl/Desktop/homework2026 test/homework2026/student_ws/build/auto_aim_hw2026'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/zyl/anaconda3/bin/conda'), ('CLUTTER_IM_MODULE', 'fcitx'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages:/home/zyl:/home/zyl'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.070318] (auto_aim_hw2026) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.099673] (-) TimerEvent: {}
+[0.111197] (auto_aim_hw2026) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[0.116019] (auto_aim_hw2026) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.172401] (auto_aim_hw2026) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.179634] (auto_aim_hw2026) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.179799] (auto_aim_hw2026) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.180096] (auto_aim_hw2026) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.182237] (auto_aim_hw2026) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.199777] (-) TimerEvent: {}
+[0.248381] (auto_aim_hw2026) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.256361] (auto_aim_hw2026) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.256563] (auto_aim_hw2026) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.256864] (auto_aim_hw2026) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.258017] (auto_aim_hw2026) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.13 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.299901] (-) TimerEvent: {}
+[0.370483] (auto_aim_hw2026) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[0.399982] (-) TimerEvent: {}
+[0.429437] (auto_aim_hw2026) StdoutLine: {'line': b'-- Found rclcpp: 16.0.18 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[0.455183] (auto_aim_hw2026) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[0.457818] (auto_aim_hw2026) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[0.462851] (auto_aim_hw2026) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[0.470404] (auto_aim_hw2026) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.480243] (auto_aim_hw2026) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.500120] (-) TimerEvent: {}
+[0.507476] (auto_aim_hw2026) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[0.508898] (auto_aim_hw2026) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[0.571609] (auto_aim_hw2026) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  \n'}
+[0.598368] (auto_aim_hw2026) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/humble/include  \n'}
+[0.600181] (-) TimerEvent: {}
+[0.630030] (auto_aim_hw2026) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[0.635379] (auto_aim_hw2026) StdoutLine: {'line': b'-- Looking for pthread.h\n'}
+[0.700287] (-) TimerEvent: {}
+[0.800567] (-) TimerEvent: {}
+[0.842860] (auto_aim_hw2026) StdoutLine: {'line': b'-- Looking for pthread.h - found\n'}
+[0.843075] (auto_aim_hw2026) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[0.898228] (auto_aim_hw2026) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[0.899447] (auto_aim_hw2026) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[0.900623] (-) TimerEvent: {}
+[0.933597] (auto_aim_hw2026) StdoutLine: {'line': b'-- Found sensor_msgs: 4.9.1 (/opt/ros/humble/share/sensor_msgs/cmake)\n'}
+[0.956915] (auto_aim_hw2026) StdoutLine: {'line': b'-- Found OpenCV: /usr (found suitable version "4.5.4", minimum required is "4") found components: core imgproc video \n'}
+[0.957703] (auto_aim_hw2026) StdoutLine: {'line': b'-- Found cv_bridge: 3.2.1 (/opt/ros/humble/share/cv_bridge/cmake)\n'}
+[1.000723] (-) TimerEvent: {}
+[1.009199] (auto_aim_hw2026) StdoutLine: {'line': b'-- Configuring done\n'}
+[1.015972] (auto_aim_hw2026) StdoutLine: {'line': b'-- Generating done\n'}
+[1.018703] (auto_aim_hw2026) StdoutLine: {'line': b'-- Build files have been written to: /home/zyl/Desktop/homework2026 test/homework2026/student_ws/build/auto_aim_hw2026\n'}
+[1.025606] (auto_aim_hw2026) CommandEnded: {'returncode': 0}
+[1.026246] (auto_aim_hw2026) JobProgress: {'identifier': 'auto_aim_hw2026', 'progress': 'build'}
+[1.027177] (auto_aim_hw2026) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/zyl/Desktop/homework2026 test/homework2026/student_ws/build/auto_aim_hw2026', '--', '-j16', '-l16'], 'cwd': '/home/zyl/Desktop/homework2026 test/homework2026/student_ws/build/auto_aim_hw2026', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_US:en'), ('USER', 'zyl'), ('LC_TIME', 'zh_CN.UTF-8'), ('XDG_SESSION_TYPE', 'x11'), ('GIT_ASKPASS', '/usr/share/cursor/resources/app/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/zyl'), ('CHROME_DESKTOP', 'cursor.desktop'), ('CONDA_SHLVL', '0'), ('OLDPWD', '/home/zyl/Desktop/homework2026 test/homework2026/student_ws'), ('TERM_PROGRAM_VERSION', '2.6.13'), ('DESKTOP_SESSION', 'ubuntu'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/cursor.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('VSCODE_GIT_ASKPASS_MAIN', '/usr/share/cursor/resources/app/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_NODE', '/usr/share/cursor/cursor'), ('MANAGERPID', '2254'), ('SYSTEMD_EXEC_PID', '2706'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('_CE_M', ''), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '5905'), ('IM_CONFIG_PHASE', '1'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'fcitx'), ('LOGNAME', 'zyl'), ('JOURNAL_STREAM', '8:17986'), ('_', '/home/zyl/.local/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'zyl'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('_CE_CONDA', ''), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/home/zyl/.local/bin:/home/zyl/.local/bin:/home/zyl/.local/bin:/home/zyl/anaconda3/condabin:/opt/ros/humble/bin:/home/zyl/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/zyl:@/tmp/.ICE-unix/2678,unix/zyl:/tmp/.ICE-unix/2678'), ('INVOCATION_ID', 'b52a037ae5954e5abfc8d0711455753b'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':1'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('XMODIFIERS', '@im=fcitx'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-cd96d05c02.sock'), ('TERM_PROGRAM', 'vscode'), ('CURSOR_TRACE_ID', '435e6ec68ca24c78a94e7cd9c520a889'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/zyl/anaconda3/bin/python'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('VSCODE_GIT_IPC_AUTH_TOKEN', 'a0219ff50d4615ac22a7be66f4ee3f67c22e8540665cdcc37bf220ac8e18aeb5'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'fcitx'), ('PWD', '/home/zyl/Desktop/homework2026 test/homework2026/student_ws/build/auto_aim_hw2026'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/zyl/anaconda3/bin/conda'), ('CLUTTER_IM_MODULE', 'fcitx'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages:/home/zyl:/home/zyl'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[1.069857] (auto_aim_hw2026) StdoutLine: {'line': b'[ 28%] \x1b[32mBuilding CXX object CMakeFiles/auto_aim_node.dir/src/serial_port.cc.o\x1b[0m\n'}
+[1.070095] (auto_aim_hw2026) StdoutLine: {'line': b'[ 28%] \x1b[32mBuilding CXX object CMakeFiles/auto_aim_node.dir/src/armor_detector.cc.o\x1b[0m\n'}
+[1.072106] (auto_aim_hw2026) StdoutLine: {'line': b'[ 71%] \x1b[32mBuilding CXX object CMakeFiles/auto_aim_node.dir/src/target_tracker.cc.o\x1b[0m\n'}
+[1.072294] (auto_aim_hw2026) StdoutLine: {'line': b'[ 71%] \x1b[32mBuilding CXX object CMakeFiles/auto_aim_node.dir/src/auto_aim_node.cc.o\x1b[0m\n'}
+[1.072388] (auto_aim_hw2026) StdoutLine: {'line': b'[ 71%] \x1b[32mBuilding CXX object CMakeFiles/auto_aim_node.dir/src/main.cc.o\x1b[0m\n'}
+[1.072958] (auto_aim_hw2026) StdoutLine: {'line': b'[ 85%] \x1b[32mBuilding CXX object CMakeFiles/auto_aim_node.dir/src/turret_protocol.cc.o\x1b[0m\n'}
+[1.100831] (-) TimerEvent: {}
+[1.201158] (-) TimerEvent: {}
+[1.301462] (-) TimerEvent: {}
+[1.401750] (-) TimerEvent: {}
+[1.502021] (-) TimerEvent: {}
+[1.602300] (-) TimerEvent: {}
+[1.702585] (-) TimerEvent: {}
+[1.802865] (-) TimerEvent: {}
+[1.903181] (-) TimerEvent: {}
+[2.003471] (-) TimerEvent: {}
+[2.103764] (-) TimerEvent: {}
+[2.204050] (-) TimerEvent: {}
+[2.304319] (-) TimerEvent: {}
+[2.404627] (-) TimerEvent: {}
+[2.504890] (-) TimerEvent: {}
+[2.605176] (-) TimerEvent: {}
+[2.705480] (-) TimerEvent: {}
+[2.805764] (-) TimerEvent: {}
+[2.906070] (-) TimerEvent: {}
+[3.006348] (-) TimerEvent: {}
+[3.106647] (-) TimerEvent: {}
+[3.206936] (-) TimerEvent: {}
+[3.307232] (-) TimerEvent: {}
+[3.407524] (-) TimerEvent: {}
+[3.507784] (-) TimerEvent: {}
+[3.608084] (-) TimerEvent: {}
+[3.708341] (-) TimerEvent: {}
+[3.808614] (-) TimerEvent: {}
+[3.908956] (-) TimerEvent: {}
+[4.009252] (-) TimerEvent: {}
+[4.109582] (-) TimerEvent: {}
+[4.210027] (-) TimerEvent: {}
+[4.310381] (-) TimerEvent: {}
+[4.410692] (-) TimerEvent: {}
+[4.510978] (-) TimerEvent: {}
+[4.611331] (-) TimerEvent: {}
+[4.711635] (-) TimerEvent: {}
+[4.811957] (-) TimerEvent: {}
+[4.912300] (-) TimerEvent: {}
+[5.012672] (-) TimerEvent: {}
+[5.112936] (-) TimerEvent: {}
+[5.213238] (-) TimerEvent: {}
+[5.313566] (-) TimerEvent: {}
+[5.413821] (-) TimerEvent: {}
+[5.514086] (-) TimerEvent: {}
+[5.614347] (-) TimerEvent: {}
+[5.714617] (-) TimerEvent: {}
+[5.814877] (-) TimerEvent: {}
+[5.915135] (-) TimerEvent: {}
+[6.015441] (-) TimerEvent: {}
+[6.115701] (-) TimerEvent: {}
+[6.215963] (-) TimerEvent: {}
+[6.316227] (-) TimerEvent: {}
+[6.416480] (-) TimerEvent: {}
+[6.515336] (auto_aim_hw2026) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable auto_aim_node\x1b[0m\n'}
+[6.516555] (-) TimerEvent: {}
+[6.616784] (-) TimerEvent: {}
+[6.717088] (-) TimerEvent: {}
+[6.817399] (-) TimerEvent: {}
+[6.917702] (-) TimerEvent: {}
+[6.928109] (auto_aim_hw2026) StdoutLine: {'line': b'[100%] Built target auto_aim_node\n'}
+[7.017864] (-) TimerEvent: {}
+[7.118453] (-) TimerEvent: {}
+[7.132805] (auto_aim_hw2026) CommandEnded: {'returncode': 0}
+[7.134534] (auto_aim_hw2026) JobProgress: {'identifier': 'auto_aim_hw2026', 'progress': 'install'}
+[7.144880] (auto_aim_hw2026) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/zyl/Desktop/homework2026 test/homework2026/student_ws/build/auto_aim_hw2026'], 'cwd': '/home/zyl/Desktop/homework2026 test/homework2026/student_ws/build/auto_aim_hw2026', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_US:en'), ('USER', 'zyl'), ('LC_TIME', 'zh_CN.UTF-8'), ('XDG_SESSION_TYPE', 'x11'), ('GIT_ASKPASS', '/usr/share/cursor/resources/app/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/zyl'), ('CHROME_DESKTOP', 'cursor.desktop'), ('CONDA_SHLVL', '0'), ('OLDPWD', '/home/zyl/Desktop/homework2026 test/homework2026/student_ws'), ('TERM_PROGRAM_VERSION', '2.6.13'), ('DESKTOP_SESSION', 'ubuntu'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/cursor.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('VSCODE_GIT_ASKPASS_MAIN', '/usr/share/cursor/resources/app/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_NODE', '/usr/share/cursor/cursor'), ('MANAGERPID', '2254'), ('SYSTEMD_EXEC_PID', '2706'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('_CE_M', ''), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '5905'), ('IM_CONFIG_PHASE', '1'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'fcitx'), ('LOGNAME', 'zyl'), ('JOURNAL_STREAM', '8:17986'), ('_', '/home/zyl/.local/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'zyl'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('_CE_CONDA', ''), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/home/zyl/.local/bin:/home/zyl/.local/bin:/home/zyl/.local/bin:/home/zyl/anaconda3/condabin:/opt/ros/humble/bin:/home/zyl/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/zyl:@/tmp/.ICE-unix/2678,unix/zyl:/tmp/.ICE-unix/2678'), ('INVOCATION_ID', 'b52a037ae5954e5abfc8d0711455753b'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':1'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('XMODIFIERS', '@im=fcitx'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-cd96d05c02.sock'), ('TERM_PROGRAM', 'vscode'), ('CURSOR_TRACE_ID', '435e6ec68ca24c78a94e7cd9c520a889'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/zyl/anaconda3/bin/python'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('VSCODE_GIT_IPC_AUTH_TOKEN', 'a0219ff50d4615ac22a7be66f4ee3f67c22e8540665cdcc37bf220ac8e18aeb5'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'fcitx'), ('PWD', '/home/zyl/Desktop/homework2026 test/homework2026/student_ws/build/auto_aim_hw2026'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/zyl/anaconda3/bin/conda'), ('CLUTTER_IM_MODULE', 'fcitx'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages:/home/zyl:/home/zyl'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[7.151071] (auto_aim_hw2026) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[7.151336] (auto_aim_hw2026) StdoutLine: {'line': b'-- Installing: /home/zyl/Desktop/homework2026 test/homework2026/student_ws/install/auto_aim_hw2026/lib/auto_aim_hw2026/auto_aim_node\n'}
+[7.152943] (auto_aim_hw2026) StdoutLine: {'line': b'-- Set runtime path of "/home/zyl/Desktop/homework2026 test/homework2026/student_ws/install/auto_aim_hw2026/lib/auto_aim_hw2026/auto_aim_node" to ""\n'}
+[7.153998] (auto_aim_hw2026) StdoutLine: {'line': b'-- Installing: /home/zyl/Desktop/homework2026 test/homework2026/student_ws/install/auto_aim_hw2026/include\n'}
+[7.154221] (auto_aim_hw2026) StdoutLine: {'line': b'-- Installing: /home/zyl/Desktop/homework2026 test/homework2026/student_ws/install/auto_aim_hw2026/include/auto_aim_hw2026\n'}
+[7.154309] (auto_aim_hw2026) StdoutLine: {'line': b'-- Installing: /home/zyl/Desktop/homework2026 test/homework2026/student_ws/install/auto_aim_hw2026/include/auto_aim_hw2026/target_tracker.h\n'}
+[7.154388] (auto_aim_hw2026) StdoutLine: {'line': b'-- Installing: /home/zyl/Desktop/homework2026 test/homework2026/student_ws/install/auto_aim_hw2026/include/auto_aim_hw2026/serial_port.h\n'}
+[7.154479] (auto_aim_hw2026) StdoutLine: {'line': b'-- Installing: /home/zyl/Desktop/homework2026 test/homework2026/student_ws/install/auto_aim_hw2026/include/auto_aim_hw2026/auto_aim_node.h\n'}
+[7.154555] (auto_aim_hw2026) StdoutLine: {'line': b'-- Installing: /home/zyl/Desktop/homework2026 test/homework2026/student_ws/install/auto_aim_hw2026/include/auto_aim_hw2026/turret_protocol.h\n'}
+[7.154628] (auto_aim_hw2026) StdoutLine: {'line': b'-- Installing: /home/zyl/Desktop/homework2026 test/homework2026/student_ws/install/auto_aim_hw2026/include/auto_aim_hw2026/armor_detector.h\n'}
+[7.154699] (auto_aim_hw2026) StdoutLine: {'line': b'-- Installing: /home/zyl/Desktop/homework2026 test/homework2026/student_ws/install/auto_aim_hw2026/include/auto_aim_hw2026/types.h\n'}
+[7.154951] (auto_aim_hw2026) StdoutLine: {'line': b'-- Installing: /home/zyl/Desktop/homework2026 test/homework2026/student_ws/install/auto_aim_hw2026/share/ament_index/resource_index/package_run_dependencies/auto_aim_hw2026\n'}
+[7.155004] (auto_aim_hw2026) StdoutLine: {'line': b'-- Installing: /home/zyl/Desktop/homework2026 test/homework2026/student_ws/install/auto_aim_hw2026/share/ament_index/resource_index/parent_prefix_path/auto_aim_hw2026\n'}
+[7.155036] (auto_aim_hw2026) StdoutLine: {'line': b'-- Installing: /home/zyl/Desktop/homework2026 test/homework2026/student_ws/install/auto_aim_hw2026/share/auto_aim_hw2026/environment/ament_prefix_path.sh\n'}
+[7.155064] (auto_aim_hw2026) StdoutLine: {'line': b'-- Installing: /home/zyl/Desktop/homework2026 test/homework2026/student_ws/install/auto_aim_hw2026/share/auto_aim_hw2026/environment/ament_prefix_path.dsv\n'}
+[7.155090] (auto_aim_hw2026) StdoutLine: {'line': b'-- Installing: /home/zyl/Desktop/homework2026 test/homework2026/student_ws/install/auto_aim_hw2026/share/auto_aim_hw2026/environment/path.sh\n'}
+[7.155117] (auto_aim_hw2026) StdoutLine: {'line': b'-- Installing: /home/zyl/Desktop/homework2026 test/homework2026/student_ws/install/auto_aim_hw2026/share/auto_aim_hw2026/environment/path.dsv\n'}
+[7.155145] (auto_aim_hw2026) StdoutLine: {'line': b'-- Installing: /home/zyl/Desktop/homework2026 test/homework2026/student_ws/install/auto_aim_hw2026/share/auto_aim_hw2026/local_setup.bash\n'}
+[7.155170] (auto_aim_hw2026) StdoutLine: {'line': b'-- Installing: /home/zyl/Desktop/homework2026 test/homework2026/student_ws/install/auto_aim_hw2026/share/auto_aim_hw2026/local_setup.sh\n'}
+[7.155195] (auto_aim_hw2026) StdoutLine: {'line': b'-- Installing: /home/zyl/Desktop/homework2026 test/homework2026/student_ws/install/auto_aim_hw2026/share/auto_aim_hw2026/local_setup.zsh\n'}
+[7.155228] (auto_aim_hw2026) StdoutLine: {'line': b'-- Installing: /home/zyl/Desktop/homework2026 test/homework2026/student_ws/install/auto_aim_hw2026/share/auto_aim_hw2026/local_setup.dsv\n'}
+[7.155254] (auto_aim_hw2026) StdoutLine: {'line': b'-- Installing: /home/zyl/Desktop/homework2026 test/homework2026/student_ws/install/auto_aim_hw2026/share/auto_aim_hw2026/package.dsv\n'}
+[7.155279] (auto_aim_hw2026) StdoutLine: {'line': b'-- Installing: /home/zyl/Desktop/homework2026 test/homework2026/student_ws/install/auto_aim_hw2026/share/ament_index/resource_index/packages/auto_aim_hw2026\n'}
+[7.155305] (auto_aim_hw2026) StdoutLine: {'line': b'-- Installing: /home/zyl/Desktop/homework2026 test/homework2026/student_ws/install/auto_aim_hw2026/share/auto_aim_hw2026/cmake/auto_aim_hw2026Config.cmake\n'}
+[7.155330] (auto_aim_hw2026) StdoutLine: {'line': b'-- Installing: /home/zyl/Desktop/homework2026 test/homework2026/student_ws/install/auto_aim_hw2026/share/auto_aim_hw2026/cmake/auto_aim_hw2026Config-version.cmake\n'}
+[7.155357] (auto_aim_hw2026) StdoutLine: {'line': b'-- Installing: /home/zyl/Desktop/homework2026 test/homework2026/student_ws/install/auto_aim_hw2026/share/auto_aim_hw2026/package.xml\n'}
+[7.155862] (auto_aim_hw2026) CommandEnded: {'returncode': 0}
+[7.166339] (auto_aim_hw2026) JobEnded: {'identifier': 'auto_aim_hw2026', 'rc': 0}
+[7.166850] (-) EventReactorShutdown: {}
